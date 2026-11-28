@@ -1,6 +1,6 @@
 cask "plan-shelf" do
-  version "0.1.7"
-  sha256 "efd34c67b6a215208995e9f3260eadeb5e9b50ac91b1ec7f6d24863ca391c727"
+  version "0.1.8"
+  sha256 "a778f092fcfad3643d4cd2e7e3bd216062c7605921e3797b1cf1ba6c279fe868"
 
   url "https://github.com/AlexChuv/plan-shelf-releases/releases/download/v#{version}/Plan-Shelf-#{version}.zip"
   name "Plan Shelf"
